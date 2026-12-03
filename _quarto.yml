@@ -1,0 +1,57 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Таны алгассан бүх математик (Гэхдээ ахисан түвшний сургалтад зайлшгүй хэрэгтэй)"
+  subtitle: "All the Math You Missed (But Need to Know for Graduate School) — 2 дахь хэвлэл"
+  author: "Томас А. Гаррити (Thomas A. Garrity)"
+  date: "2026-12-03"
+  chapters:
+    - index.qmd
+    - preface.qmd
+    - structure.qmd
+    - summaries.qmd
+    - ch01-linear-algebra.qmd
+    - ch02-real-analysis.qmd
+    - ch03-vector-calculus.qmd
+    - ch04-topology.qmd
+    - ch05-classical-stokes.qmd
+    - ch06-differential-forms.qmd
+    - ch07-curvature.qmd
+    - ch08-geometry.qmd
+    - ch09-countability.qmd
+    - ch10-number-theory.qmd
+    - ch11-algebra.qmd
+    - ch12-algebraic-number-theory.qmd
+    - ch13-complex-analysis.qmd
+    - ch14-analytic-number-theory.qmd
+    - ch15-lebesgue.qmd
+    - ch16-fourier.qmd
+    - ch17-differential-equations.qmd
+    - ch18-combinatorics-probability.qmd
+    - ch19-algorithms.qmd
+    - ch20-category-theory.qmd
+    - appendix.qmd
+    - references.qmd
+
+crossref:
+  fig-title: "Зураг"
+  tbl-title: "Хүснэгт"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    html-math-method: mathjax
+  pdf:
+    documentclass: scrreprt
+    pdf-engine: xelatex
+    mainfont: "Times New Roman"
+    sansfont: "Arial"
+    monofont: "Consolas"
+    toc: true
+    number-sections: false
